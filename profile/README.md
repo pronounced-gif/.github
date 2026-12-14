@@ -21,6 +21,8 @@ All apps: [Pronounced GIF LLC on the App Store](https://apps.apple.com/us/develo
 
 - Website: [gifnotgif.com](https://gifnotgif.com/)
 - LinkedIn: [Pronounced GIF](https://www.linkedin.com/company/pgif/)
+- YouTube: [@PronouncedGIF](https://www.youtube.com/@PronouncedGIF)
+- Facebook: [Pronounced GIF](https://www.facebook.com/profile.php?id=61596046688073)
 - Support: support@gifnotgif.com
 
 Forms Editor: PollCue works with Google Forms. It is not affiliated with or endorsed by Google LLC.
