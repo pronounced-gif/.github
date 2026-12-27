@@ -1,6 +1,6 @@
 # Pronounced GIF
 
-[Pronounced GIF](https://gifnotgif.com/) is an independent studio that makes iPhone and iPad apps. Each app does one job, with no account wall.
+[Pronounced GIF](https://gifnotgif.com/) is an independent studio that makes iPhone and iPad apps. Each app does its job, with no account wall.
 
 Website: **[gifnotgif.com](https://gifnotgif.com/)**
 
